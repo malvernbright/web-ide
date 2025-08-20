@@ -1,0 +1,29 @@
+{
+  "name": "online-ide",
+  "version": "1.0.0",
+  "description": "Web IDE for running JavaScript, Python, and XML code",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "js-server": "cd server && node server.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build && cd ../server && npm run build",
+    "install-deps": "npm install && cd client && npm install && cd ../server && npm install",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ide",
+    "online-ide",
+    "code-editor",
+    "javascript",
+    "python",
+    "xml"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
